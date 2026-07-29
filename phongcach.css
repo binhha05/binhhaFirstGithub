@@ -1,0 +1,187 @@
+@charset "UTF-8";
+body {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.top-bar {
+  background-color: #df3739;
+  padding: 8px;
+}
+.top-bar .acc-pay-shop {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: flex-end;
+  margin-right: 150px;
+}
+.top-bar .acc-pay-shop a {
+  text-decoration: none;
+  color: #fff;
+  display: inline-block;
+}
+.top-bar .acc-pay-shop a:hover {
+  color: black;
+}
+
+.main-header .container {
+  max-width: 1170px;
+  margin: 0 auto;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 90px;
+}
+.main-header .container .logo img {
+  max-height: 70px;
+  width: auto;
+  display: block;
+  margin: 10px;
+  margin-right: 20px;
+  cursor: pointer;
+}
+.main-header .container .search-form {
+  display: flex;
+  margin: 0;
+  height: 40px;
+  margin-right: auto;
+}
+.main-header .container .search-form input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-right: none;
+  /* Bỏ viền bên phải để dính liền vào nút */
+  outline: none;
+  border-radius: 4px 0 0 4px;
+  /* Bo tròn góc trái */
+  box-sizing: border-box;
+  width: 300px;
+  height: 100%;
+}
+.main-header .container .search-form button {
+  height: 100%;
+  background-color: #e32124;
+  /* Màu đỏ */
+  color: white;
+  border: none;
+  padding: 0 15px;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+  /* Bo tròn góc phải */
+}
+.main-header .container .menu {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+.main-header .container .menu a {
+  text-decoration: none;
+  color: #333;
+  font-size: 17px;
+  padding: 8px 10px;
+  display: inline-block;
+  transition: all 0.05s ease-in-out;
+}
+.main-header .container .menu a:hover {
+  background-color: #e32124;
+  color: white;
+  border-radius: 20px;
+}
+.main-header .container .dropdown {
+  position: relative;
+}
+.main-header .container .dropdown:hover .dropdown-menu {
+  display: block;
+}
+.main-header .container .dropdown .fa-solid {
+  font-size: 10px;
+  padding-left: 2px;
+}
+.main-header .container .dropdown .dropdown-menu {
+  display: none;
+  position: absolute;
+  margin-top: 0;
+  background-color: #fff;
+  min-width: 250px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  padding: 0px 0;
+  list-style: none;
+  z-index: 99;
+}
+.main-header .container .dropdown .dropdown-menu::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 42px;
+  border-width: 0 9px 10px 9px;
+  border-style: solid;
+  border-color: transparent transparent #ddd transparent;
+  z-index: 1;
+}
+.main-header .container .dropdown .dropdown-menu::after {
+  content: "";
+  position: absolute;
+  margin-top: -216px;
+  left: 17%;
+  border-width: 0 8px 9px 8px;
+  border-style: solid;
+  border-color: transparent transparent #fff transparent;
+  z-index: 2;
+}
+.main-header .container .dropdown .dropdown-menu li a {
+  display: block;
+  padding: 10px 15px;
+  color: #333;
+  text-decoration: none;
+  font-weight: normal;
+  border-radius: 0;
+  border: 1px solid #ccc;
+  outline: none;
+  box-sizing: border-box;
+}
+.main-header .container .dropdown .dropdown-menu li a:hover {
+  background-color: #e32124;
+  color: white;
+}
+
+.home-banner {
+  width: 100%;
+  position: relative;
+}
+.home-banner .banner-swiper {
+  position: relative;
+}
+.home-banner .banner-swiper .swiper-slide a {
+  display: block;
+  width: 100%;
+}
+.home-banner .banner-swiper .swiper-slide a img {
+  height: 456px;
+  width: 1521px;
+  display: block;
+  object-fit: cover;
+}
+.home-banner .banner-swiper .swiper-button-next,
+.home-banner .banner-swiper .swiper-button-prev {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.3);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-top: 0;
+}
+.home-banner .banner-swiper .swiper-button-next::after,
+.home-banner .banner-swiper .swiper-button-prev::after {
+  font-size: 16px;
+  font-weight: bold;
+}
+.home-banner .banner-swiper .swiper-button-next:hover,
+.home-banner .banner-swiper .swiper-button-prev:hover {
+  background-color: #e32124;
+}

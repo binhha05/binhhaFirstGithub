@@ -1,0 +1,220 @@
+body {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.top-bar {
+    background-color: #df3739;
+    padding: 8px;
+
+    .acc-pay-shop {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        justify-content: flex-end;
+        margin-right: 150px;
+
+        a {
+            text-decoration: none;
+            color: #fff;
+            display: inline-block;
+
+            &:hover {
+                color: black;
+            }
+        }
+    }
+
+}
+
+.main-header {
+    .container {
+        max-width: 1170px; // Giới hạn độ rộng đúng bằng trang mẫu
+        margin: 0 auto; // Căn giữa toàn bộ khối ra giữa màn hình 
+        padding: 0 15px; // Thêm chút khoảng trống 2 bên mép màn hình      
+        display: flex; // Ép Logo, Ô search, Menu lên cùng 1 hàng 
+        align-items: center; // Căn giữa theo chiều dọc cho thẳng hàng        
+        justify-content: space-between; //Đẩy Logo sang trái, Search ở giữa, Menu sang phải       
+        height: 90px;
+
+        .logo img {
+            max-height: 70px;
+            width: auto;
+            display: block;
+            margin: 10px;
+            margin-right: 20px;
+            cursor: pointer;
+        }
+
+        .search-form {
+            display: flex;
+            margin: 0;
+            height: 40px;
+            margin-right: auto;
+
+            input {
+                padding: 8px 12px;
+                border: 1px solid #ccc;
+                border-right: none;
+                /* Bỏ viền bên phải để dính liền vào nút */
+                outline: none;
+                border-radius: 4px 0 0 4px;
+                /* Bo tròn góc trái */
+                box-sizing: border-box;
+                width: 300px;
+                height: 100%;
+            }
+
+            button {
+                height: 100%;
+                background-color: #e32124;
+                /* Màu đỏ */
+                color: white;
+                border: none;
+                padding: 0 15px;
+                cursor: pointer;
+                border-radius: 0 4px 4px 0;
+                /* Bo tròn góc phải */
+            }
+        }
+
+        .menu {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+
+            a {
+                text-decoration: none;
+                color: #333;
+                font-size: 17px;
+                padding: 8px 10px;
+                display: inline-block;
+                transition: all 0.05s ease-in-out;
+
+                &:hover {
+                    background-color: #e32124;
+                    color: white;
+                    border-radius: 20px;
+                }
+            }
+        }
+
+        .dropdown {
+            position: relative;
+
+            &:hover .dropdown-menu {
+                display: block;
+            }
+
+            .fa-solid {
+                font-size: 10px;
+                padding-left: 2px;
+            }
+
+            .dropdown-menu {
+                display: none; // Mặc định ẨN đi                   
+                position: absolute; // Thả tự do ngay bên dưới chữ Sản phẩm                   
+                margin-top: 0; // Nằm ngay mép dưới của chữ Sản phẩm                  
+                background-color: #fff;
+                min-width: 250px; // Độ rộng của bảng xổ xuống
+                border: 1px solid #ddd;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); // Tạo bóng đổ nhẹ cho đẹp                  
+                padding: 0px 0;
+                list-style: none; // Bỏ dấu chấm tròn mặc định của <ul>                  
+                z-index: 99; // Đảm bảo nó đè lên các phần tử bên dưới (như ảnh banner)                 
+
+                &::before {
+                    content: "";
+                    position: absolute;
+                    top: -10px; // Đẩy mũi tên trồi lên phía trên khung
+                    left: 42px;
+                    border-width: 0 9px 10px 9px;
+                    border-style: solid;
+                    border-color: transparent transparent #ddd transparent; // Chỉ hiện màu trắng ở mép dưới
+                    z-index: 1;
+                }
+
+                &::after {
+                    content: "";
+                    position: absolute;
+                    margin-top: -216px;
+                    left: 17%;
+                    border-width: 0 8px 9px 8px;
+                    border-style: solid;
+                    border-color: transparent transparent #fff transparent; // Màu trắng trùng với nền của list
+                    z-index: 2; // Đè lên ::before
+                }
+
+                li {
+                    a {
+                        display: block;
+                        padding: 10px 15px;
+                        color: #333;
+                        text-decoration: none;
+                        font-weight: normal; // Cho chữ con mảnh hơn chữ menu chính 
+                        border-radius: 0; // Không bị dính bo tròn viên thuốc của menu cha                           
+                        border: 1px solid #ccc;
+                        outline: none;
+                        box-sizing: border-box;
+
+                        &:hover {
+                            background-color: #e32124; // Hover vào mục con thì đổi màu nền
+                            color: white;
+
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.home-banner {
+    width: 100%;
+    position: relative;
+
+    .banner-swiper {
+
+        position: relative;
+
+
+        .swiper-slide {
+            a {
+                display: block;
+                width: 100%;
+
+                img {
+                    height: 456px; // // Giữ đúng tỉ lệ ảnh
+                    width: 1521px;
+                    display: block;
+                    object-fit: cover;
+                }
+            }
+        }
+
+        // // Tùy chỉnh 2 nút mũi tên qua lại
+        .swiper-button-next,
+        .swiper-button-prev {
+            position: absolute;
+            top: 50%; // // Kéo nút xuống chính giữa chiều cao banner
+            transform: translateY(-50%); // // Bí thuật giúp nút nằm CHUẨN GIỮA 100% (không bị lệch xuống dưới)
+            z-index: 10;
+            color: #fff; // // Màu mũi tên
+            background-color: rgba(0, 0, 0, 0.3); // // Nền tối mờ phía sau mũi tên
+            width: 40px;
+            height: 40px;
+            border-radius: 50%; // // Bo tròn nút
+            margin-top: 0;
+
+            &::after {
+                font-size: 16px; // // Chỉnh kích thước icon mũi tên nhỏ lại cho đẹp
+                font-weight: bold;
+            }
+
+            &:hover {
+                background-color: #e32124; // // Rê chuột vào đổi sang màu đỏ chủ đạo
+            }
+        }
+
+    }
+}

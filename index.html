@@ -1,0 +1,87 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mau demo</title>
+    <link rel="stylesheet" href="./phongcach.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+
+        <div class="top-bar">
+            <div class="acc-pay-shop">
+                <a href="#" class="acc">Tài khoản</a>
+                <a href="#" class="pay">Thanh toán</a>
+                <a href="#" class="shop">Cửa hàng</a>
+            </div>
+        </div>
+        <div class="main-header">
+            <div class="container">
+
+                <a href="#" class="logo">
+                    <img src="./LogoTheme.png" />
+                </a>
+                <form class="search-form">
+                    <input type="text" placeholder="Tìm kiếm...">
+                    <button type="submit">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                    </button>
+                </form>
+                <div class="menu">
+                    <a href="#" class="home">Trang chủ</a>
+                    <div class="dropdown">
+                        <a href="#" class="dropdown-btn">Sản phẩm<i class="fa-solid fa-chevron-down"></i></a>
+                        <!-- Bảng danh sách sổ xuống -->
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Mật ong sữa chúa</a></li>
+                            <li><a href="#">Mật ong rừng</a></li>
+                            <li><a href="#">Mật ong gừng</a></li>
+                            <li><a href="#">Mật ong hoa cà phê</a></li>
+                            <li><a href="#">Mật ong hoa nhãn</a></li>
+                        </ul>
+                    </div>
+                    <a href="#" class="tt">Thanh toán</a>
+                    <a href="#" class="gt">Giới thiệu</a>
+                    <a href="#" class="lh">Liên hệ</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="home-banner">
+        <!-- Thẻ bọc chính của Swiper -->
+        <div class="swiper banner-swiper">
+            <div class="swiper-wrapper">
+
+                <!-- Banner 1 -->
+                <div class="swiper-slide">
+                    <a href="#">
+                        <img src="./sldier1.jpg">
+                    </a>
+                </div>
+
+                <!-- Banner 2 -->
+                <div class="swiper-slide">
+                    <a href="#">
+                        <img src="./sldier2.jpg">
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- 2 Nút mũi tên điều hướng qua lại -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="phongcach.js"></script>
+</body>
+
+</html>
